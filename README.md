@@ -73,4 +73,4 @@ Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-Developed with ❤️ by [Sooraj Studio](https://github.com/soorajstudio).
+Developed with ❤️ by [Sooraj Studio](https://github.com/soorajstudio), Meghanath, Parvathy.
